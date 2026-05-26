@@ -1,0 +1,23 @@
+# Xcode
+build/
+DerivedData/
+*.xcodeproj/xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+xcuserdata/
+
+# macOS
+.DS_Store
+
+# JetBrains
+.idea/
+*.iml
+
+# Swift Package Manager (used in spike/)
+.build/
+Packages/
+Package.resolved
+
+# Local-only docs and scratch
+spike/
+CLAUDE.md
+roadmap.md
