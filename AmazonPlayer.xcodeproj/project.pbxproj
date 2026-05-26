@@ -1,0 +1,343 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		15367A6CC414F3768A9FD3A1 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15E6FB645BE12B1A7939747F /* AppDelegate.swift */; };
+		226AD00A83569BDE7BD389B5 /* LaunchAtLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8978DB5A4ED82561A055089E /* LaunchAtLogin.swift */; };
+		7AF1AE7A53831AD64E09B824 /* PlayerWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 299086828E7AB1FEA26DB4FC /* PlayerWindowController.swift */; };
+		87B533BF8461634C2557FD28 /* OverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6A23D1CEDB1AC618EEBA55 /* OverlayView.swift */; };
+		B59EA4EEF2A7299973846BF6 /* PlayerState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F1952008DC5277C52FC709B /* PlayerState.swift */; };
+		CB7B067BBBBC8D9F928D1696 /* OverlayWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AA77523F904C0577237DD89 /* OverlayWindowController.swift */; };
+		E58925FBDF886EF626DB1354 /* overlay.js in Resources */ = {isa = PBXBuildFile; fileRef = 64BF031A809307D51EF62345 /* overlay.js */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		15E6FB645BE12B1A7939747F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		1AA77523F904C0577237DD89 /* OverlayWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayWindowController.swift; sourceTree = "<group>"; };
+		299086828E7AB1FEA26DB4FC /* PlayerWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerWindowController.swift; sourceTree = "<group>"; };
+		64BF031A809307D51EF62345 /* overlay.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = overlay.js; sourceTree = "<group>"; };
+		8978DB5A4ED82561A055089E /* LaunchAtLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLogin.swift; sourceTree = "<group>"; };
+		8F1952008DC5277C52FC709B /* PlayerState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerState.swift; sourceTree = "<group>"; };
+		F8306B66727794B73BE5E08B /* AmazonPlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AmazonPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		FA6A23D1CEDB1AC618EEBA55 /* OverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		2AB53B3DD9EF2D5206D68F97 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				F8306B66727794B73BE5E08B /* AmazonPlayer.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		996E1C0285BE718B6C276FA8 = {
+			isa = PBXGroup;
+			children = (
+				EA89A51608FFCE261A43DEE7 /* AmazonPlayer */,
+				2AB53B3DD9EF2D5206D68F97 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		EA89A51608FFCE261A43DEE7 /* AmazonPlayer */ = {
+			isa = PBXGroup;
+			children = (
+				15E6FB645BE12B1A7939747F /* AppDelegate.swift */,
+				8978DB5A4ED82561A055089E /* LaunchAtLogin.swift */,
+				FA6A23D1CEDB1AC618EEBA55 /* OverlayView.swift */,
+				1AA77523F904C0577237DD89 /* OverlayWindowController.swift */,
+				8F1952008DC5277C52FC709B /* PlayerState.swift */,
+				299086828E7AB1FEA26DB4FC /* PlayerWindowController.swift */,
+				EC29120A7F2A19F72D38A126 /* Bridge */,
+			);
+			path = AmazonPlayer;
+			sourceTree = "<group>";
+		};
+		EC29120A7F2A19F72D38A126 /* Bridge */ = {
+			isa = PBXGroup;
+			children = (
+				64BF031A809307D51EF62345 /* overlay.js */,
+			);
+			path = Bridge;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		5A6403411E95AFF47B361316 /* AmazonPlayer */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B005C654DB03C6DC61513D5B /* Build configuration list for PBXNativeTarget "AmazonPlayer" */;
+			buildPhases = (
+				722F85C7F577E28B57A1197A /* Sources */,
+				96A588D40C0B3471250F41AE /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = AmazonPlayer;
+			packageProductDependencies = (
+			);
+			productName = AmazonPlayer;
+			productReference = F8306B66727794B73BE5E08B /* AmazonPlayer.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		454D50B41639420B346657CC /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					5A6403411E95AFF47B361316 = {
+						DevelopmentTeam = "";
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 25C2A0E877CBA206C7B7FA32 /* Build configuration list for PBXProject "AmazonPlayer" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 996E1C0285BE718B6C276FA8;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 2AB53B3DD9EF2D5206D68F97 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				5A6403411E95AFF47B361316 /* AmazonPlayer */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		96A588D40C0B3471250F41AE /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E58925FBDF886EF626DB1354 /* overlay.js in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		722F85C7F577E28B57A1197A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				15367A6CC414F3768A9FD3A1 /* AppDelegate.swift in Sources */,
+				226AD00A83569BDE7BD389B5 /* LaunchAtLogin.swift in Sources */,
+				87B533BF8461634C2557FD28 /* OverlayView.swift in Sources */,
+				CB7B067BBBBC8D9F928D1696 /* OverlayWindowController.swift in Sources */,
+				B59EA4EEF2A7299973846BF6 /* PlayerState.swift in Sources */,
+				7AF1AE7A53831AD64E09B824 /* PlayerWindowController.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		130B9146863507AD33F70C5A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liftric.AmazonPlayer;
+				PRODUCT_NAME = AmazonPlayer;
+				SDKROOT = macosx;
+			};
+			name = Debug;
+		};
+		2E11371778E691C53131F173 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				MARKETING_VERSION = 0.1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liftric.AmazonPlayer;
+				PRODUCT_NAME = AmazonPlayer;
+				SDKROOT = macosx;
+			};
+			name = Release;
+		};
+		593304C5684123B71B153EE3 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSMinimumSystemVersion = 14.0;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Release;
+		};
+		62B1B3C7A06F1B294C817E68 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = "";
+				ENABLE_HARDENED_RUNTIME = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_LSMinimumSystemVersion = 14.0;
+				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.9;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		25C2A0E877CBA206C7B7FA32 /* Build configuration list for PBXProject "AmazonPlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				62B1B3C7A06F1B294C817E68 /* Debug */,
+				593304C5684123B71B153EE3 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		B005C654DB03C6DC61513D5B /* Build configuration list for PBXNativeTarget "AmazonPlayer" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				130B9146863507AD33F70C5A /* Debug */,
+				2E11371778E691C53131F173 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 454D50B41639420B346657CC /* Project object */;
+}
