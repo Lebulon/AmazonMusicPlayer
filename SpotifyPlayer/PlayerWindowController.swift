@@ -7,8 +7,9 @@ final class PlayerWindowController: NSWindowController, NSWindowDelegate, WKScri
     private var lastVisibleFrame = NSRect(x: 200, y: 200, width: 1100, height: 720)
     private(set) var isHiddenMode = false
 
-    // Real Safari UA. Amazon Music serves a degraded / DRM-incompatible page to
-    // unrecognised UAs. Verified in Phase 0.
+    // Real Safari UA. Spotify serves the FairPlay/Safari EME path to a Safari UA
+    // (Widevine is used for Chrome/Firefox and is unavailable in WebKit), and an
+    // unrecognised UA gets a degraded page. Verified in Phase 0.
     private static let safariUA = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.6 Safari/605.1.15"
 
     init(state: PlayerState) {
@@ -19,7 +20,7 @@ final class PlayerWindowController: NSWindowController, NSWindowDelegate, WKScri
             backing: .buffered,
             defer: false
         )
-        window.title = "AmazonPlayer"
+        window.title = "SpotifyPlayer"
         window.isReleasedWhenClosed = false
         super.init(window: window)
         window.delegate = self
@@ -33,9 +34,9 @@ final class PlayerWindowController: NSWindowController, NSWindowDelegate, WKScri
 
     private func setupWebView() {
         let config = WKWebViewConfiguration()
-        // .default() over .init(forIdentifier:). Amazon's auth session is
-        // dropped on app quit either way (their server invalidates it), so we
-        // accept that limitation and pick the more vanilla data-store path.
+        // Persistent default data store so the Spotify login cookie survives
+        // restarts. (WebKit ITP can interfere with the accounts.spotify.com ↔
+        // open.spotify.com cookie handoff; if login loops appear, revisit this.)
         config.websiteDataStore = .default()
         config.mediaTypesRequiringUserActionForPlayback = []
 
@@ -62,7 +63,7 @@ final class PlayerWindowController: NSWindowController, NSWindowDelegate, WKScri
         webView.autoresizingMask = [.width, .height]
         webView.customUserAgent = Self.safariUA
         content.addSubview(webView)
-        webView.load(URLRequest(url: URL(string: "https://music.amazon.com")!))
+        webView.load(URLRequest(url: URL(string: "https://open.spotify.com")!))
     }
 
     // MARK: show/hide

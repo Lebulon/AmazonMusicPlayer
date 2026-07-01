@@ -1,4 +1,4 @@
-name: AmazonPlayer
+name: SpotifyPlayer
 options:
   bundleIdPrefix: com.liftric
   deploymentTarget:
@@ -17,14 +17,14 @@ settings:
     INFOPLIST_KEY_LSMinimumSystemVersion: "14.0"
     ENABLE_HARDENED_RUNTIME: NO
 targets:
-  AmazonPlayer:
+  SpotifyPlayer:
     type: application
     platform: macOS
     sources:
-      - path: AmazonPlayer
+      - path: SpotifyPlayer
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.liftric.AmazonPlayer
-        PRODUCT_NAME: AmazonPlayer
+        PRODUCT_BUNDLE_IDENTIFIER: com.liftric.SpotifyPlayer
+        PRODUCT_NAME: SpotifyPlayer
         MARKETING_VERSION: "0.1.0"
         CURRENT_PROJECT_VERSION: "1"

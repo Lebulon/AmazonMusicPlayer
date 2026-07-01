@@ -64,7 +64,7 @@ struct OverlayView: View {
     private var mainRow: some View {
         HStack(spacing: 8) {
             VStack(alignment: .leading, spacing: 1) {
-                Text(state.title ?? "Sign in to Amazon Music")
+                Text(state.title ?? "Sign in to Spotify")
                     .font(.system(size: 13, weight: .medium))
                     .foregroundColor(.white)
                     .lineLimit(1)

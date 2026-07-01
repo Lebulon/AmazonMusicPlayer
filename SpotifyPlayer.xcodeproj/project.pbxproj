@@ -7,61 +7,61 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		15367A6CC414F3768A9FD3A1 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 15E6FB645BE12B1A7939747F /* AppDelegate.swift */; };
-		226AD00A83569BDE7BD389B5 /* LaunchAtLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8978DB5A4ED82561A055089E /* LaunchAtLogin.swift */; };
-		7AF1AE7A53831AD64E09B824 /* PlayerWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 299086828E7AB1FEA26DB4FC /* PlayerWindowController.swift */; };
-		87B533BF8461634C2557FD28 /* OverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA6A23D1CEDB1AC618EEBA55 /* OverlayView.swift */; };
-		B59EA4EEF2A7299973846BF6 /* PlayerState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8F1952008DC5277C52FC709B /* PlayerState.swift */; };
-		CB7B067BBBBC8D9F928D1696 /* OverlayWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1AA77523F904C0577237DD89 /* OverlayWindowController.swift */; };
-		E58925FBDF886EF626DB1354 /* overlay.js in Resources */ = {isa = PBXBuildFile; fileRef = 64BF031A809307D51EF62345 /* overlay.js */; };
+		01E280CA929125B7D20851B6 /* PlayerWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 77E106EB915BFBBCEF2C2E18 /* PlayerWindowController.swift */; };
+		210DD77B701AB561BB299E88 /* OverlayWindowController.swift in Sources */ = {isa = PBXBuildFile; fileRef = A52B8410C054A73F28A88DD2 /* OverlayWindowController.swift */; };
+		34B28D22B4BBA53315C27960 /* LaunchAtLogin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 907328ED538C48411FBF2B94 /* LaunchAtLogin.swift */; };
+		51AEF053CE2F7BC988DB24BA /* PlayerState.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2D85CAA6C5F2425F3AA54624 /* PlayerState.swift */; };
+		8A85C91DC48929B1B7D8E327 /* overlay.js in Resources */ = {isa = PBXBuildFile; fileRef = D4C3D812CFB3699B5637B886 /* overlay.js */; };
+		9E9D873E80DD146E6EA58672 /* OverlayView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1799814C8908AA78AA6E25E7 /* OverlayView.swift */; };
+		C732EEB0410F76ACFA744AB2 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 925CFF0B1DD3F486875C42F7 /* AppDelegate.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
-		15E6FB645BE12B1A7939747F /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
-		1AA77523F904C0577237DD89 /* OverlayWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayWindowController.swift; sourceTree = "<group>"; };
-		299086828E7AB1FEA26DB4FC /* PlayerWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerWindowController.swift; sourceTree = "<group>"; };
-		64BF031A809307D51EF62345 /* overlay.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = overlay.js; sourceTree = "<group>"; };
-		8978DB5A4ED82561A055089E /* LaunchAtLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLogin.swift; sourceTree = "<group>"; };
-		8F1952008DC5277C52FC709B /* PlayerState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerState.swift; sourceTree = "<group>"; };
-		F8306B66727794B73BE5E08B /* AmazonPlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AmazonPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		FA6A23D1CEDB1AC618EEBA55 /* OverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayView.swift; sourceTree = "<group>"; };
+		1799814C8908AA78AA6E25E7 /* OverlayView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayView.swift; sourceTree = "<group>"; };
+		2D85CAA6C5F2425F3AA54624 /* PlayerState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerState.swift; sourceTree = "<group>"; };
+		77E106EB915BFBBCEF2C2E18 /* PlayerWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlayerWindowController.swift; sourceTree = "<group>"; };
+		888793885E16308E7653C900 /* SpotifyPlayer.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SpotifyPlayer.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		907328ED538C48411FBF2B94 /* LaunchAtLogin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LaunchAtLogin.swift; sourceTree = "<group>"; };
+		925CFF0B1DD3F486875C42F7 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		A52B8410C054A73F28A88DD2 /* OverlayWindowController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OverlayWindowController.swift; sourceTree = "<group>"; };
+		D4C3D812CFB3699B5637B886 /* overlay.js */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.javascript; path = overlay.js; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXGroup section */
-		2AB53B3DD9EF2D5206D68F97 /* Products */ = {
+		0C9E62C3022C8C037DA7CD5F /* SpotifyPlayer */ = {
 			isa = PBXGroup;
 			children = (
-				F8306B66727794B73BE5E08B /* AmazonPlayer.app */,
+				925CFF0B1DD3F486875C42F7 /* AppDelegate.swift */,
+				907328ED538C48411FBF2B94 /* LaunchAtLogin.swift */,
+				1799814C8908AA78AA6E25E7 /* OverlayView.swift */,
+				A52B8410C054A73F28A88DD2 /* OverlayWindowController.swift */,
+				2D85CAA6C5F2425F3AA54624 /* PlayerState.swift */,
+				77E106EB915BFBBCEF2C2E18 /* PlayerWindowController.swift */,
+				A9666F157041DC20C9A1B909 /* Bridge */,
+			);
+			path = SpotifyPlayer;
+			sourceTree = "<group>";
+		};
+		239AB0022CAC5C6E1002BF17 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				888793885E16308E7653C900 /* SpotifyPlayer.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
 		};
-		996E1C0285BE718B6C276FA8 = {
+		8598348E382A5F47DB9CF71E = {
 			isa = PBXGroup;
 			children = (
-				EA89A51608FFCE261A43DEE7 /* AmazonPlayer */,
-				2AB53B3DD9EF2D5206D68F97 /* Products */,
+				0C9E62C3022C8C037DA7CD5F /* SpotifyPlayer */,
+				239AB0022CAC5C6E1002BF17 /* Products */,
 			);
 			sourceTree = "<group>";
 		};
-		EA89A51608FFCE261A43DEE7 /* AmazonPlayer */ = {
+		A9666F157041DC20C9A1B909 /* Bridge */ = {
 			isa = PBXGroup;
 			children = (
-				15E6FB645BE12B1A7939747F /* AppDelegate.swift */,
-				8978DB5A4ED82561A055089E /* LaunchAtLogin.swift */,
-				FA6A23D1CEDB1AC618EEBA55 /* OverlayView.swift */,
-				1AA77523F904C0577237DD89 /* OverlayWindowController.swift */,
-				8F1952008DC5277C52FC709B /* PlayerState.swift */,
-				299086828E7AB1FEA26DB4FC /* PlayerWindowController.swift */,
-				EC29120A7F2A19F72D38A126 /* Bridge */,
-			);
-			path = AmazonPlayer;
-			sourceTree = "<group>";
-		};
-		EC29120A7F2A19F72D38A126 /* Bridge */ = {
-			isa = PBXGroup;
-			children = (
-				64BF031A809307D51EF62345 /* overlay.js */,
+				D4C3D812CFB3699B5637B886 /* overlay.js */,
 			);
 			path = Bridge;
 			sourceTree = "<group>";
@@ -69,87 +69,87 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		5A6403411E95AFF47B361316 /* AmazonPlayer */ = {
+		951F0413B86CB91EA82EB4F1 /* SpotifyPlayer */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = B005C654DB03C6DC61513D5B /* Build configuration list for PBXNativeTarget "AmazonPlayer" */;
+			buildConfigurationList = BBB4A3C313A17AEC2B0A465F /* Build configuration list for PBXNativeTarget "SpotifyPlayer" */;
 			buildPhases = (
-				722F85C7F577E28B57A1197A /* Sources */,
-				96A588D40C0B3471250F41AE /* Resources */,
+				C671CFCE537FEC46378B723D /* Sources */,
+				E7C51931FE4EB8533E99022C /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
-			name = AmazonPlayer;
+			name = SpotifyPlayer;
 			packageProductDependencies = (
 			);
-			productName = AmazonPlayer;
-			productReference = F8306B66727794B73BE5E08B /* AmazonPlayer.app */;
+			productName = SpotifyPlayer;
+			productReference = 888793885E16308E7653C900 /* SpotifyPlayer.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		454D50B41639420B346657CC /* Project object */ = {
+		82F85FE647B0F4F1A693239E /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				BuildIndependentTargetsInParallel = YES;
 				LastUpgradeCheck = 1430;
 				TargetAttributes = {
-					5A6403411E95AFF47B361316 = {
+					951F0413B86CB91EA82EB4F1 = {
 						DevelopmentTeam = "";
 						ProvisioningStyle = Manual;
 					};
 				};
 			};
-			buildConfigurationList = 25C2A0E877CBA206C7B7FA32 /* Build configuration list for PBXProject "AmazonPlayer" */;
+			buildConfigurationList = 7E9753AE45D03677A18D1EE4 /* Build configuration list for PBXProject "SpotifyPlayer" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
 				Base,
 				en,
 			);
-			mainGroup = 996E1C0285BE718B6C276FA8;
+			mainGroup = 8598348E382A5F47DB9CF71E;
 			minimizedProjectReferenceProxies = 1;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 2AB53B3DD9EF2D5206D68F97 /* Products */;
+			productRefGroup = 239AB0022CAC5C6E1002BF17 /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				5A6403411E95AFF47B361316 /* AmazonPlayer */,
+				951F0413B86CB91EA82EB4F1 /* SpotifyPlayer */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		96A588D40C0B3471250F41AE /* Resources */ = {
+		E7C51931FE4EB8533E99022C /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E58925FBDF886EF626DB1354 /* overlay.js in Resources */,
+				8A85C91DC48929B1B7D8E327 /* overlay.js in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		722F85C7F577E28B57A1197A /* Sources */ = {
+		C671CFCE537FEC46378B723D /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				15367A6CC414F3768A9FD3A1 /* AppDelegate.swift in Sources */,
-				226AD00A83569BDE7BD389B5 /* LaunchAtLogin.swift in Sources */,
-				87B533BF8461634C2557FD28 /* OverlayView.swift in Sources */,
-				CB7B067BBBBC8D9F928D1696 /* OverlayWindowController.swift in Sources */,
-				B59EA4EEF2A7299973846BF6 /* PlayerState.swift in Sources */,
-				7AF1AE7A53831AD64E09B824 /* PlayerWindowController.swift in Sources */,
+				C732EEB0410F76ACFA744AB2 /* AppDelegate.swift in Sources */,
+				34B28D22B4BBA53315C27960 /* LaunchAtLogin.swift in Sources */,
+				9E9D873E80DD146E6EA58672 /* OverlayView.swift in Sources */,
+				210DD77B701AB561BB299E88 /* OverlayWindowController.swift in Sources */,
+				51AEF053CE2F7BC988DB24BA /* PlayerState.swift in Sources */,
+				01E280CA929125B7D20851B6 /* PlayerWindowController.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin XCBuildConfiguration section */
-		130B9146863507AD33F70C5A /* Debug */ = {
+		02DA5C7877DAA900DF665B2B /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -160,13 +160,13 @@
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.liftric.AmazonPlayer;
-				PRODUCT_NAME = AmazonPlayer;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liftric.SpotifyPlayer;
+				PRODUCT_NAME = SpotifyPlayer;
 				SDKROOT = macosx;
 			};
 			name = Debug;
 		};
-		2E11371778E691C53131F173 /* Release */ = {
+		02DD4A9D9F31594D719FB22F /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
@@ -177,13 +177,13 @@
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 0.1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.liftric.AmazonPlayer;
-				PRODUCT_NAME = AmazonPlayer;
+				PRODUCT_BUNDLE_IDENTIFIER = com.liftric.SpotifyPlayer;
+				PRODUCT_NAME = SpotifyPlayer;
 				SDKROOT = macosx;
 			};
 			name = Release;
 		};
-		593304C5684123B71B153EE3 /* Release */ = {
+		6580FB9AA338A7789F37A88A /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -246,7 +246,7 @@
 			};
 			name = Release;
 		};
-		62B1B3C7A06F1B294C817E68 /* Debug */ = {
+		DFB46694E5A8324388B4056A /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -319,25 +319,25 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		25C2A0E877CBA206C7B7FA32 /* Build configuration list for PBXProject "AmazonPlayer" */ = {
+		7E9753AE45D03677A18D1EE4 /* Build configuration list for PBXProject "SpotifyPlayer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				62B1B3C7A06F1B294C817E68 /* Debug */,
-				593304C5684123B71B153EE3 /* Release */,
+				DFB46694E5A8324388B4056A /* Debug */,
+				6580FB9AA338A7789F37A88A /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		B005C654DB03C6DC61513D5B /* Build configuration list for PBXNativeTarget "AmazonPlayer" */ = {
+		BBB4A3C313A17AEC2B0A465F /* Build configuration list for PBXNativeTarget "SpotifyPlayer" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				130B9146863507AD33F70C5A /* Debug */,
-				2E11371778E691C53131F173 /* Release */,
+				02DA5C7877DAA900DF665B2B /* Debug */,
+				02DD4A9D9F31594D719FB22F /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 454D50B41639420B346657CC /* Project object */;
+	rootObject = 82F85FE647B0F4F1A693239E /* Project object */;
 }

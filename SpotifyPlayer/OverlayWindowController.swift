@@ -4,7 +4,7 @@ import SwiftUI
 final class OverlayWindowController: NSWindowController, NSWindowDelegate {
     private let state: PlayerState
 
-    private static let frameKey = "AmazonPlayerOverlayFrame"
+    private static let frameKey = "SpotifyPlayerOverlayFrame"
     private static let defaultFrame = NSRect(x: 200, y: 100, width: 380, height: 60)
 
     init(state: PlayerState,
